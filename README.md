@@ -50,7 +50,7 @@ The **HR Technology & HCM market** is estimated at **$30–35B globally (2024)**
 
 ## Open-Source GitHub Projects
 
-| Project | ⭐ Stars | License | Position Mgmt | Headcount Planning | Description |
+| Project | ⭐ GitHub_Stars | License | Position Mgmt | Headcount Planning | Description |
 |---------|---------|---------|:-------------:|:------------------:|-------------|
 | [Horilla HR](https://github.com/horilla/horilla-hr) <a href="https://github.com/horilla/horilla-hr/stargazers"><img src="https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white" alt="Stars" /></a> | ~4.2k | LGPL-2.1 | ⚠️ Job position field on employee | ✅ Headcount charts | Complete Django HRMS: directory, attendance, leave, payroll, performance, projects, assets, helpdesk. Positions feed headcount charts but no funded-seat abstraction. Self-hosted on Railway—flat cost as you scale. |
 | [Frappe HR](https://github.com/frappe/hrms) <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="Stars" /></a> | ~3.8k | GPL-3.0 | ❌ Employee-centric | ⚠️ Basic via ERPNext | Full HR/payroll platform integrated with ERPNext accounting. No position-management feature surfaced. Best for Frappe ecosystem orgs. |
@@ -62,7 +62,7 @@ The **HR Technology & HCM market** is estimated at **$30–35B globally (2024)**
 | [MintHCM](https://github.com/minthcm/minthcm) <a href="https://github.com/minthcm/minthcm/stargazers"><img src="https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white" alt="Stars" /></a> | ~480 | AGPL-3.0 | ❌ | ⚠️ Recruitment-focused | "CRM reinvented for HR" on SuiteCRM: talent skills inventory, employee relationships, recruitment, onboarding. No position management. |
 | [Wukong HRM](https://github.com/wukong-hrm/wukong-hrm) <a href="https://github.com/wukong-hrm/wukong-hrm/stargazers"><img src="https://img.shields.io/github/stars/wukong-hrm/wukong-hrm?style=social&color=white" alt="Stars" /></a> | ~350 | Apache-2.0 / Commercial | ❌ | ⚠️ Hiring lifecycle | Java/Spring Boot/Vue.js enterprise HR suite: hiring, onboarding, KPI reviews, compensation. Dual-licensed. No position management surfaced. |
 
-> **Sorted by GitHub stars (descending)**. Star badges link to each repo's stargazers page.  
+> **Sorted by GitHub_Stars (descending)**. Stars_Badges link to each repo's stargazers page.  
 > **Key gap**: No open-source project ships true **position-as-funded-seat** abstraction with budget governance. Building it requires: position entity independent of employees, budget-per-position tracking, approval workflows for creation/reclassification, over-staffing controls, and attribute inheritance from position to hire.
 
 ---
@@ -71,7 +71,7 @@ The **HR Technology & HCM market** is estimated at **$30–35B globally (2024)**
 
 1. **Fork** the repo.
 2. **Add/edit** entries in `README.md` (follow existing table format).
-3. **Include**: name, link, 1–2 sentence description, SaaS vs. open-source, pricing, free tier, company size (SaaS), stars (OSS).
+3. **Include**: name, link, 1–2 sentence description, SaaS vs. open-source, pricing, free tier, company size (SaaS), GitHub_Stars (OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
