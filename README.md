@@ -95,6 +95,19 @@ The **HR Technology & HCM market** is estimated at **$30–35B globally (2024)**
 
 ---
 
+## Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own awesome list
+- 📢 **Sharing** it with your HR, Finance, and Engineering networks
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) — every contribution helps keep this list updated and maintained
+
+Thank you for your support! 🙏
+
+---
+
 **Made for HR leaders, finance partners, and public-sector administrators evaluating position and headcount governance.**
 
 Let's be honest about the gap between enterprise position management and open-source HRMS foundations. 🚀
